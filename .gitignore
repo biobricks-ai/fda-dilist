@@ -1,0 +1,7 @@
+.venv
+download/
+brick/
+__pycache__/
+*.pyc
+inspect_data.py
+page.html

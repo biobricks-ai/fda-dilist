@@ -1,0 +1,9 @@
+{
+    "@context": "https://biobricks.ai/context/source.jsonld",
+    "@type": "Source",
+    "name": "fda-dilist",
+    "url": "https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-severity-and-toxicity-dilist-dataset",
+    "title": "FDA DILIst Dataset",
+    "description": "The Drug-Induced Liver Injury Severity and Toxicity (DILIst) dataset consists of 1,279 drugs divided into two classes according to their potential for causing DILI.",
+    "license": "Public Domain"
+}

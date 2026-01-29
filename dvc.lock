@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 0b8a388f3244eb486682699552b889af
+      size: 730
+    outs:
+    - path: download/DILIst_Supplementary_Table.xlsx
+      hash: md5
+      md5: b7f6c020ee40f2e85941e773af0458b3
+      size: 49205
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/DILIst_Supplementary_Table.xlsx
+      hash: md5
+      md5: b7f6c020ee40f2e85941e773af0458b3
+      size: 49205
+    - path: stages/02_build.py
+      hash: md5
+      md5: 1660dc26a320cbd4039f524fc05d29a4
+      size: 1252
+    outs:
+    - path: brick/fda_dilist.parquet
+      hash: md5
+      md5: d1b45d697bb00d88eb3c05db92217bde
+      size: 26396
